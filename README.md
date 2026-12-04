@@ -38,7 +38,7 @@ Each project may include:
 
 ###🎓 Professional Training Certificates
 
-* **
+* **[View IT & Digital Certifications](./certifications)** Certified IT Systems Technician (EQF Level 4 – IEFP / Passaporte Qualifica) and Advanced Digital Proficiency modules.
 
 ---
 
@@ -80,4 +80,5 @@ Cada projeto pode incluir:
 
 ### 🎓 Certificados de Formação Profissional
 
-* **
+* **[Ver Certificações Técnicas e Digitais](./certifications)** Técnico de Sistemas Informáticos (Nível 4 QNQ – IEFP / Passaporte Qualifica) e módulos de Proficiência Digital Nível Avançado.
+
