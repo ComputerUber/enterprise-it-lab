@@ -36,6 +36,10 @@ Each project may include:
 * Packet Tracer simulations
 * Screenshots and configurations
 
+###🎓 Professional Training Certificates
+
+* **
+
 ---
 
 ## 🇵🇹 Visão Geral
@@ -73,3 +77,7 @@ Cada projeto pode incluir:
 * Diagramas de rede (Visio)
 * Simulações no Packet Tracer
 * Screenshots e configurações
+
+### 🎓 Certificados de Formação Profissional
+
+* **
