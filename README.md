@@ -36,7 +36,7 @@ Each project may include:
 * Packet Tracer simulations
 * Screenshots and configurations
 
-###🎓 Professional Training Certificates
+### 🎓 Professional Training Certificates
 
 * **[View IT & Digital Certifications](./certifications)** Certified IT Systems Technician (EQF Level 4 – IEFP / Passaporte Qualifica) and Advanced Digital Proficiency modules.
 
