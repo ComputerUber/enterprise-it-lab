@@ -32,6 +32,18 @@
 ### Complementary Digital & IT Certifications (IEFP)
 * **Advanced Digital Proficiency** (*Proficiência Digital Nível Avançado*) – 150h (Apr 2024)
 
+* ### Advanced Digital Proficiency Certification (150h)
+* **Issuing Institution:** IEFP / Passaporte Qualifica
+* **Completion Date:** April 30, 2024
+
+| Code | Competence Unit (UC) | Hours |
+| :---: | :--- | :---: |
+| **CD_1** | Filtering, analyzing, and retrieving digital content | 25h |
+| **CD_2** | Communicating, sharing, and collaborating through digital technologies | 25h |
+| **CD_3** | Creating and integrating digital content in different formats | 50h |
+| **CD_4** | Promoting privacy and security in digital environments | 25h |
+| **CD_5** | Troubleshooting technical problems in digital environments | 25h |
+
 ---
 
 ## 🇵🇹 Técnico de Sistemas Informáticos (Nível 4 QNQ / EQF)
