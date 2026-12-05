@@ -29,8 +29,6 @@
 | **Programming & Web** | 0789, 0791, 10791 | Java Programming & Java Web Application Development | 150h |
 | **Programming & Web** | 0792–0793 | HTML Web Page Creation, CGI Scripts & CSS | 50h |
 
-### Complementary Digital & IT Certifications (IEFP)
-* **Advanced Digital Proficiency** (*Proficiência Digital Nível Avançado*) – 150h (Apr 2024)
 
 * ### Advanced Digital Proficiency Certification (150h)
 * **Issuing Institution:** IEFP / Passaporte Qualifica
