@@ -69,5 +69,14 @@
 | **Programação e Web** | 0789, 0791, 10791 | Programação em JAVA e Desenvolvimento de Aplicações Web em JAVA | 150h |
 | **Programação e Web** | 0792–0793 | Criação de páginas para a web em hipertexto, Scripts CGI e folhas de estilo | 50h |
 
-### Formações Complementares em Competências Digitais (IEFP)
-* **Proficiência Digital Nível Avançado** – 150h (Abr 2024)
+### Certificação em Proficiência Digital Nível Avançado (150h)
+* **Entidade Emissora:** IEFP / Passaporte Qualifica
+* **Data de Certificação:** 30 de abril de 2024
+
+| Código | Unidade de Competência (UC) | Horas |
+| :---: | :--- | :---: |
+| **CD_1** | Filtrar, analisar e recuperar conteúdos digitais | 25h |
+| **CD_2** | Comunicar, partilhar e colaborar através de tecnologias digitais | 25h |
+| **CD_3** | Criar e integrar conteúdos digitais em diferentes formatos | 50h |
+| **CD_4** | Promover a privacidade e a segurança em ambientes digitais | 25h |
+| **CD_5** | Resolver problemas técnicos em ambientes digitais | 25h |
